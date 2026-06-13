@@ -1,0 +1,8 @@
+/target
+*.mv2
+*.mv2e
+.dev-refs.md
+/Images
+imgsearch
+db.mv2
+Images.zip
